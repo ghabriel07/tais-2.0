@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Criar nova conta</title>
+  <link rel="stylesheet" href="css/criar_conta.css">
+</head>
+<body>
+  <div class="container">
+    <div class="form-box">
+      <h1>Cria nova conta</h1>
+      <form action="#" method="post">
+        <input type="text" placeholder="Nome completo" required>
+        <input type="email" placeholder="E-mail" required>
+        <input type="password" placeholder="Senha" required>
+        <input type="password" placeholder="Confirma senha" required>
+
+        <label for="tipo-conta">Tipo de conta</label>
+        <select id="tipo-conta" required>
+          <option value="psicologa">Psicóloga</option>
+          <option value="gestao">Gestão</option>
+          <option value="recepcao">Recepção</option>
+        </select>
+
+        <button type="submit" class="btn-cadastrar">Cadastrar</button>
+      </form>
+      <a href="index.html" class="voltar">Voltar ao login</a>
+    </div>
+  </div>
+</body>
+</html>

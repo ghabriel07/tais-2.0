@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pacientes</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
+
+    <link rel="stylesheet" href="css/pacientes.css">
+</head>
+<body>
+
+<div class="layout">
+
+    
+    <aside class="sidebar">
+        <a href="dashboard.html" class="item nav-link">
+            <i class="bi bi-speedometer2"></i>
+            <span>Dashboard</span>
+        </a>
+
+        <a class="item nav-link">
+            <i class="bi bi-person-badge"></i>
+            <span>Pacientes</span>
+        </a>
+
+        <a href="registrar.html" class="item nav-link">
+            <i class="bi bi-journal-text"></i>
+            <span>Registros</span>
+        </a>
+
+        <a href="campanha.html" class="item nav-link">
+            <i class="bi bi-journal-text"></i>
+            <span>Campanhas</span>
+        </a>
+
+        <a href="index.html" class="item nav-link">
+            <i class="bi bi-box-arrow-right"></i>
+            <span>Sair</span>
+        </a>
+    </aside>
+
+    
+    <main class="conteudo">
+
+        <div class="topo">
+            <h1>Pacientes</h1>
+
+            <div class="top-actions">
+                <div class="search-box">
+                    <i class="bi bi-search"></i>
+                    <input type="text" placeholder="Buscar paciente por nome...">
+                </div>
+
+                <button class="btn btn-primary novo-btn" data-bs-toggle="modal" data-bs-target="#modalNovoPaciente">
+                        + Novo Paciente
+                </button>
+
+                <div class="perfil">
+                    <i class="bi bi-bell"></i>
+                    <img src="img/img.6.avif" alt="">
+                    <span>Olá, Dra. Tais</span>
+                </div>
+            </div>
+        </div>
+
+        
+        <div class="lista">
+
+            <div class="card-paciente">
+                <img src="img/img.3.jpeg" class="foto">
+                <div class="dados">
+                    <h4>Luana</h4>
+                    <p>23 anos</p>
+                </div>
+
+                <span class="ultima">Última consulta</span>
+
+                <span class="badge-status verde">Em acompanhamento</span>
+
+                <span class="badge-ativa">Ativa</span>
+            </div>
+
+            <div class="card-paciente">
+                <img src="img/img.2.jpeg" class="foto">
+                <div class="dados">
+                    <h4>Lucas</h4>
+                    <p>23 anos</p>
+                </div>
+
+                <span class="ultima">Última consulta</span>
+
+                <span class="badge-status azul">Concluido</span>
+
+                <span class="badge-ativa">Ativa</span>
+            </div>
+
+            <div class="card-paciente">
+                <img src="img/img.4.png" class="foto">
+                <div class="dados">
+                    <h4>João</h4>
+                    <p>23 anos</p>
+                </div>
+
+                <span class="ultima">Última consulta</span>
+
+                <span class="badge-status azul">Concluido</span>
+
+                <span class="badge-ativa">Ativa</span>
+            </div>
+
+            <div class="card-paciente">
+                <img src="img/img.5.jpeg" class="foto">
+                <div class="dados">
+                    <h4>Arthur</h4>
+                    <p>23 anos</p>
+                </div>
+
+                <span class="ultima">Última consulta</span>
+
+                <span class="badge-status azul">Concluido</span>
+
+                <span class="badge-ativa">Ativa</span>
+            </div>
+
+        </div>
+
+        <div class="paginacao">
+            <button class="pg">&lt;</button>
+            <button class="pg">1</button>
+            <button class="pg">2</button>
+            <button class="pg">4</button>
+            <button class="pg">Próximo &gt;</button>
+        </div>
+
+    </main>
+</div>
+<div class="modal fade" id="modalNovoPaciente" tabindex="-1">
+  <div class="modal-dialog modal-xl modal-dialog-centered">
+    <div class="modal-content card-shadow">
+
+      <div class="modal-header">
+        <h4 class="modal-title fw-bold">Novo Paciente – Registro de Acompanhamento</h4>
+        <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+      </div>
+
+      <div class="modal-body">
+
+        <p class="text-muted mb-4">
+          Preencha as informações para iniciar o acompanhamento do paciente.
+        </p>
+
+        
+        <div class="card p-4 card-shadow">
+
+          
+          <h5 class="fw-bold mb-3">Dados do Paciente</h5>
+
+          <div class="row g-3">
+            <div class="col-md-6">
+              <input class="form-control" placeholder="Nome completo">
+            </div>
+            <div class="col-md-6">
+              <input class="form-control" placeholder="Idade">
+            </div>
+            <div class="col-md-6">
+              <input class="form-control" placeholder="Data de nascimento">
+            </div>
+            <div class="col-md-6">
+              <input class="form-control" placeholder="CPF">
+            </div>
+            <div class="col-md-6">
+              <input class="form-control" placeholder="Telefone">
+            </div>
+            <div class="col-md-6">
+              <input class="form-control" placeholder="Endereço">
+            </div>
+            <div class="col-md-12">
+              <input class="form-control" placeholder="Responsável (se menor de idade)">
+            </div>
+          </div>
+
+          <hr class="my-4">
+
+          
+          <h5 class="fw-bold mb-3">Informações Clínicas</h5>
+
+          <div class="row g-3">
+            <div class="col-md-6">
+              <input class="form-control" placeholder="Motivo da consulta">
+            </div>
+            <div class="col-md-6">
+              <input class="form-control" placeholder="Observações iniciais">
+            </div>
+            <div class="col-md-6">
+              <input class="form-control" placeholder="Encaminhamento (se houver)">
+            </div>
+            <div class="col-md-6">
+              <input class="form-control" placeholder="Histórico breve">
+            </div>
+          </div>
+
+          <hr class="my-4">
+
+         
+          <h5 class="fw-bold mb-3">Registro de Acompanhamento</h5>
+
+          <div class="row g-3">
+            <div class="col-md-6">
+              <select class="form-select">
+                <option>Status</option>
+                <option>Em acompanhamento</option>
+                <option>Atendido</option>
+              </select>
+            </div>
+
+            <div class="col-md-6">
+              <select class="form-select">
+                <option>Em acompanhamento</option>
+                <option>Concluído</option>
+              </select>
+            </div>
+
+            <div class="col-md-6">
+              <select class="form-select">
+                <option>Frequência</option>
+                <option>Semanal</option>
+                <option>Quinzenal</option>
+              </select>
+            </div>
+
+            <div class="col-md-6">
+              <select class="form-select">
+                <option>Psicóloga responsável</option>
+                <option>Dra. tais</option>
+              </select>
+            </div>
+
+            <div class="col-md-6">
+              <input class="form-control" placeholder="Data da primeira sessão">
+            </div>
+            <div class="col-md-6">
+              <input class="form-control" placeholder="Objetivos do tratamento">
+            </div>
+
+            <div class="col-md-12">
+              <textarea class="form-control" rows="3" placeholder="Notas iniciais"></textarea>
+            </div>
+          </div>
+
+        </div>
+
+      </div>
+
+      <div class="modal-footer">
+        <button class="btn btn-primary px-4">Salvar</button>
+        <button class="btn btn-light" data-bs-dismiss="modal">Cancelar</button>
+      </div>
+
+    </div>
+  </div>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>

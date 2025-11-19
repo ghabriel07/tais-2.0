@@ -1,0 +1,61 @@
+body {
+  background-color: #f8f9fa;
+  font-family: 'Poppins', sans-serif;
+}
+
+
+.sidebar {
+  width: 240px;
+  min-height: 100vh;
+  background: linear-gradient(180deg, #007BFF 0%, #0056b3 100%);
+}
+
+.sidebar .nav-link {
+  font-size: 1.1rem;
+  border-radius: 8px;
+  padding: 10px 15px;
+}
+
+.sidebar .nav-link:hover,
+.sidebar .nav-link.active {
+ background-color: #5cbac7;
+
+}
+
+.content {
+  
+  min-height: 100vh;
+}
+
+.page-title {
+  color: #004085;
+  font-weight: 700;
+}
+
+
+.campanha-card {
+  background-color: #007BFF;
+  color: white;
+  border: none;
+  border-radius: 16px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  transition: 0.3s;
+}
+
+.campanha-card:hover {
+  transform: translateY(-4px);
+}
+
+
+.qr-icon {
+  font-size: 64px;
+  color: white;
+  opacity: 0.9;
+  margin-top: 10px;
+  transition: all 0.3s ease;
+}
+
+.qr-icon:hover {
+  transform: scale(1.15);
+  text-shadow: 0 0 12px rgba(255, 255, 255, 0.8);
+}

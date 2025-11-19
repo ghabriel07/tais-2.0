@@ -1,0 +1,85 @@
+
+body {
+  margin: 0;
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: #2196f3;
+  font-family: "Poppins", sans-serif;
+}
+
+.container .caixa {
+  background-color: #ffffff10;
+  backdrop-filter: blur(5px);
+  border-radius: 20px;
+  padding: 50px 80px;
+  text-align: center;
+  color: #fff;
+}
+
+h1 {
+  margin-bottom: 40px;
+  font-size: 28px;
+}
+
+
+.cards {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 25px;
+}
+
+.card {
+  background-color: #fff;
+  color: #2196f3;
+  border-radius: 20px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.15);
+  padding: 25px 70px;
+  cursor: pointer;
+  transition: 0.3s;
+  width: 250px;
+}
+
+.card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.2);
+}
+
+.card input {
+  display: none;
+}
+
+.card .conteudo {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+}
+
+.card i {
+  font-size: 38px;
+}
+
+.card span {
+  font-size: 18px;
+  font-weight: 600;
+}
+
+.botao {
+  margin-top: 40px;
+}
+
+.entrar {
+  display: inline-block;
+  padding: 12px 50px;
+  font-weight: 600;
+  font-size: 16px;
+  border-radius: 15px;
+  background-color: #fff;
+  color:#2196f3;
+  text-decoration: none;
+  pointer-events: none;
+  transition: 0.3s;
+}
